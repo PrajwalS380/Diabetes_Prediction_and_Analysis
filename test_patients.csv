@@ -1,0 +1,5 @@
+patient_id,age,gender,bmi,glucose_level,insulin_level,blood_pressure
+P001,45,Male,28.5,145,120,80
+P002,32,Female,22.1,85,60,72
+P003,58,Male,31.2,180,200,95
+P004,24,Female,19.5,90,55,70
